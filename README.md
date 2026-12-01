@@ -68,6 +68,18 @@ Having built digital platforms across the Caribbean and international markets, I
 > **Domain:** Applied Generative AI & Video Automation | **Stack:** Python, Remotion (React), Google Cloud TTS, ElevenLabs, EBU R128  
 > Autonomous multi-agent media production engine integrating YouTube social listening with quantitative outlier velocity scoring, triple-hook angle scripting, and automated Remotion video assembly with broadcast loudness normalization (-14 LUFS).
 
+#### 8. [Firecrawl Corporate Intelligence Engine](https://github.com/mike190995/firecrawl-corporate-intelligence)
+> **Domain:** Data Intelligence & Automated Executive Discovery | **Stack:** Python 3.11, Firecrawl API, Crawl4AI Async, Pydantic v2, Rich  
+> Autonomous B2B executive enrichment engine combining Firecrawl API and token-free Crawl4AI headless browsing. Features an 8-tier seniority hierarchy scoring algorithm, regional WhatsApp link normalizers (`wa.me/1868`), and marketing tech-stack fingerprinting (Meta Pixel, GA4, CMS).
+
+#### 9. [Phygital Cohort LMS: Zero-Trust Hardware-Bound LMS](https://github.com/mike190995/phygital-cohort-lms)
+> **Domain:** Zero-Trust Security & Regulated Technical EdTech | **Stack:** Node.js, Express, React 19, Firebase Firestore / Functions, Web NFC API  
+> Physical-digital hybrid LMS engineered for high-consequence vocational certifications. Enforces Zero-Trust Three-Fold Authentication (physical NFC smartcard UID taps + browser hardware fingerprint binding + ephemeral session cookies) to eliminate proxy attendance and exam fraud.
+
+#### 10. [Argon Design System & Motion Engineering Showcase](https://github.com/mike190995/argon-design-system)
+> **Domain:** Design Engineering & High-Performance UI | **Stack:** React 19, Tailwind CSS v4, Motion 12, GSAP ScrollTrigger, Vite 6  
+> Anti-generic editorial design system showcasing systemic Z-index scale rationing, calibrated taste dials (variance 9/10, motion 9/10), spring micro-interactions, velocity-aware critique stacking, and Web Audio spatial frequency synthesizers.
+
 ---
 ### Technical Leadership & Engineering Values
 
