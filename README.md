@@ -64,6 +64,11 @@ Having built digital platforms across the Caribbean and international markets, I
 
 ---
 
+#### 7. [Autonomous Multi-Agent Content Pipeline](https://github.com/mike190995/autonomous-content-pipeline)
+> **Domain:** Applied Generative AI & Video Automation | **Stack:** Python, Remotion (React), Google Cloud TTS, ElevenLabs, EBU R128  
+> Autonomous multi-agent media production engine integrating YouTube social listening with quantitative outlier velocity scoring, triple-hook angle scripting, and automated Remotion video assembly with broadcast loudness normalization (-14 LUFS).
+
+---
 ### Technical Leadership & Engineering Values
 
 - **Pragmatic Architecture Over Resume-Driven Development:** Choose the simplest architecture that completely solves the operational problem. Use serverless managed services to eliminate DevOps overhead.
@@ -75,3 +80,4 @@ Having built digital platforms across the Caribbean and international markets, I
 <div align="center">
   <sub>Engineered with precision. Available for strategic advisory, cloud modernization, and principal architecture consulting.</sub>
 </div>
+
